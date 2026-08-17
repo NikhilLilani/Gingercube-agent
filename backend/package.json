@@ -1,0 +1,26 @@
+{
+  "name": "automation-superhero-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js backend for the Automation Superhero AI coding agent platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/db/migrate.js",
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.233",
+    "@fastify/cors": "^11.0.1",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.12.0",
+    "ignore": "^7.0.5",
+    "pg": "^8.23.0",
+    "simple-git": "^3.28.0"
+  }
+}
